@@ -1,0 +1,26 @@
+# Personal Info
+Name: Annapureddy Thripada
+Title: Software Engineering Student & Developer
+Email: annapureddythripada@example.com
+GitHub: https://github.com/annapureddythripada-cmyk
+LinkedIn: https://linkedin.com/in/annapureddythripada
+Location: India
+
+# About Me
+I am a passionate software engineering student specializing in systems programming and frontend development. I enjoy solving complex algorithmic problems and building beautiful, responsive web applications.
+
+# Skills
+- Languages: C, C++, HTML5, CSS3, JavaScript (ES6)
+- Developer Tools: Git, VS Code, Makefile, GCC
+
+# Projects
+## Project 1: 2D Graphics Editor
+Description: A robust desktop 2D graphics editor application developed in C, featuring shape rendering, brush customization, and custom canvas export capabilities.
+Link: https://github.com/annapureddythripada-cmyk/2D-GRAPHICS-EDITOR
+
+## Project 2: IPL 2026 Toolkit
+Description: A collection of C utilities and algorithms designed to process and analyze player statistics, match scores, and rankings for the Indian Premier League.
+Link: https://github.com/annapureddythripada-cmyk/ipl2026
+
+# Education
+- B.Tech in Computer Science and Engineering | Vel Tech University (2025 - Present)
